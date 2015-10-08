@@ -70,3 +70,4 @@
     - Xxxを第一引数に取るstaticメソッド
 - 拡張メソッドがある言語ではこちらを使う
 - 局所的に使いたい場合があるので「XxxExtension」では困る気がする
+    - （Kotlinは@JvmMultifileClassがあるのでクラス名が被っても大丈夫なようだ）
